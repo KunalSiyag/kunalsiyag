@@ -63,7 +63,7 @@ A store built to break on sale day: 26 switchable production bugs, 27 incident l
 <tr>
 <td valign="top">
 
-**[ProUpiQr](https://github.com/KunalSiyag/upi-qr)** · [live](https://www.proupiqr.in/)<br/>
+**[ProUpiQr](https://www.proupiqr.in/)**<br/>
 Free UPI QR codes for shops, cabs and freelancers, made on your device. 250K+ impressions and about 150 users a day.
 
 </td>
@@ -80,7 +80,6 @@ Self-destructing links for passwords, API keys and `.env` files. Encrypted in th
 <summary><b>more projects</b></summary>
 <br/>
 
-- **[Chandrapur](https://github.com/KunalSiyag/chandrapur)**: a harvest-fair day in a North Indian railway town in Three.js, with villagers you can talk to by voice
 - **[Ask OLake](https://github.com/KunalSiyag/ask-olake)**: a docs assistant that cites every answer and admits when it doesn't know
 - **[altsvg](https://github.com/KunalSiyag/altsvg)**: turns alt text into a same-size SVG placeholder, plain or in ASCII
 - **[fieldcards](https://github.com/KunalSiyag/fieldcards)**: outdoor photos into printable scavenger-hunt cards, using a local Gemma model
@@ -88,8 +87,6 @@ Self-destructing links for passwords, API keys and `.env` files. Encrypted in th
 - **[Project North Star](https://github.com/KunalSiyag/Project-NorthStar)**: a market-data platform with a Go matching engine; held sub-3 ms P99 engine latency at 5,000 ticks/sec in a live deployment
 - **[Project Atlas](https://github.com/KunalSiyag/Project-Atlas)**: a provider-independent AI agent platform in Go, starting from its inference gateway
 - **[Orion](https://github.com/KunalSiyag/ContributeHub)**: a workspace for open-source contributors, from finding an issue to the merged PR
-- **[URL_Shortener_DevOps](https://github.com/KunalSiyag/URL_Shortener_DevOps)**: Go + Redis + Postgres behind NGINX, with full CI/CD; 700+ package downloads
-- **[farmerCibil](https://github.com/KunalSiyag/farmerCibil)**, **[SmartContracts](https://github.com/KunalSiyag/SmartContracts)**: escrow and supply-chain contracts in Solidity
 
 </details>
 
