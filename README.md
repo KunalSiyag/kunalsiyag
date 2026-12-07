@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://kunalsiyag.github.io/projects/">all projects</a> /
+  <a href="https://kunalsiyag.github.io/projects/?c=play">play my games</a> /
   <a href="https://kunalsiyag.github.io">site</a> /
   <a href="https://dev.to/kunalsiyag">dev.to</a> /
   <a href="https://medium.com/@kunal_writes">medium</a> /
@@ -75,6 +77,8 @@ Self-destructing links for passwords, API keys and `.env` files. Encrypted in th
 </td>
 </tr>
 </table>
+
+**[Arcade](https://kunalsiyag.github.io/projects/?c=play)**: eight browser games and real-time scenes built end to end by MiniMax M4 (a rally stage, a pixel air racer, a platformer, living dioramas and more). Play them in your browser.
 
 <details>
 <summary><b>more projects</b></summary>
