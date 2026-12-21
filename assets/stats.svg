@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="408" viewBox="0 0 960 408" role="img" aria-labelledby="title desc">
   <title id="title">GitHub stats for KunalSiyag</title>
-  <desc id="desc">repos: 30 public; stars: 13; followers: 9; merged prs: 187; commits: 986 in the last year; contribs: 5,689 in the last year; streak: 0 days now, 34 best; on github: 4 years. Top languages: TypeScript, JavaScript, GDScript, Python, CSS.</desc>
+  <desc id="desc">repos: 30 public; stars: 13; followers: 9; merged prs: 190; commits: 989 in the last year; contribs: 5,713 in the last year; streak: 2 days now, 34 best; on github: 4 years. Top languages: TypeScript, JavaScript, GDScript, Python, CSS.</desc>
   <style>
     text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace;font-size:13px;white-space:pre}
     .logo{fill:#d2a8ff;font-size:10px;opacity:.85}
@@ -35,19 +35,19 @@
   <text x="290" y="98"><tspan fill="#ffa657">repos      </tspan><tspan fill="#c9d1d9">30 public</tspan></text>
   <text x="290" y="118"><tspan fill="#ffa657">stars      </tspan><tspan fill="#c9d1d9">13</tspan></text>
   <text x="290" y="138"><tspan fill="#ffa657">followers  </tspan><tspan fill="#c9d1d9">9</tspan></text>
-  <text x="290" y="158"><tspan fill="#ffa657">merged prs </tspan><tspan fill="#c9d1d9">187</tspan></text>
-  <text x="290" y="178"><tspan fill="#ffa657">commits    </tspan><tspan fill="#c9d1d9">986 in the last year</tspan></text>
-  <text x="290" y="198"><tspan fill="#ffa657">contribs   </tspan><tspan fill="#c9d1d9">5,689 in the last year</tspan></text>
-  <text x="290" y="218"><tspan fill="#ffa657">streak     </tspan><tspan fill="#c9d1d9">0 days now, 34 best</tspan></text>
+  <text x="290" y="158"><tspan fill="#ffa657">merged prs </tspan><tspan fill="#c9d1d9">190</tspan></text>
+  <text x="290" y="178"><tspan fill="#ffa657">commits    </tspan><tspan fill="#c9d1d9">989 in the last year</tspan></text>
+  <text x="290" y="198"><tspan fill="#ffa657">contribs   </tspan><tspan fill="#c9d1d9">5,713 in the last year</tspan></text>
+  <text x="290" y="218"><tspan fill="#ffa657">streak     </tspan><tspan fill="#c9d1d9">2 days now, 34 best</tspan></text>
   <text x="290" y="238"><tspan fill="#ffa657">on github  </tspan><tspan fill="#c9d1d9">4 years</tspan></text>
   <text x="640" y="62" fill="#ffa657">languages</text>
   <rect x="640.0" y="76" width="223.4" height="8" rx="2" fill="#3178c6"/>
   <circle cx="645" cy="104" r="4" fill="#3178c6"/>
   <text x="656" y="108" fill="#c9d1d9">TypeScript    <tspan fill="#6e7681"> 75.4%</tspan></text>
-  <rect x="865.4" y="76" width="24.6" height="8" rx="2" fill="#f1e05a"/>
+  <rect x="865.4" y="76" width="24.7" height="8" rx="2" fill="#f1e05a"/>
   <circle cx="645" cy="124" r="4" fill="#f1e05a"/>
   <text x="656" y="128" fill="#c9d1d9">JavaScript    <tspan fill="#6e7681">  8.9%</tspan></text>
-  <rect x="892.0" y="76" width="24.3" height="8" rx="2" fill="#355570"/>
+  <rect x="892.1" y="76" width="24.2" height="8" rx="2" fill="#355570"/>
   <circle cx="645" cy="144" r="4" fill="#355570"/>
   <text x="656" y="148" fill="#c9d1d9">GDScript      <tspan fill="#6e7681">  8.8%</tspan></text>
   <rect x="918.3" y="76" width="7.1" height="8" rx="2" fill="#3572A5"/>
@@ -108,7 +108,7 @@
   <text x="127.6" y="381.2" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-02-07: 0</title></text>
   <text x="144.2" y="296" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-02-08: 0</title></text>
   <text x="144.2" y="310.2" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-02-09: 0</title></text>
-  <text x="144.2" y="324.4" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-02-10: 6</title></text>
+  <text x="144.2" y="324.4" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-02-10: 6</title></text>
   <text x="144.2" y="338.6" fill="#0e4429" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">░░<title>2026-02-11: 2</title></text>
   <text x="144.2" y="352.8" fill="#0e4429" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">░░<title>2026-02-12: 1</title></text>
   <text x="144.2" y="367" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-02-13: 3</title></text>
@@ -164,12 +164,12 @@
   <text x="260.4" y="381.2" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-04-04: 0</title></text>
   <text x="277.0" y="296" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-04-05: 0</title></text>
   <text x="277.0" y="310.2" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-04-06: 7</title></text>
-  <text x="277.0" y="324.4" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-04-07: 6</title></text>
-  <text x="277.0" y="338.6" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-04-08: 6</title></text>
+  <text x="277.0" y="324.4" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-04-07: 6</title></text>
+  <text x="277.0" y="338.6" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-04-08: 6</title></text>
   <text x="277.0" y="352.8" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-04-09: 0</title></text>
   <text x="277.0" y="367" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-04-10: 7</title></text>
   <text x="277.0" y="381.2" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-04-11: 5</title></text>
-  <text x="293.6" y="296" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-04-12: 6</title></text>
+  <text x="293.6" y="296" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-04-12: 6</title></text>
   <text x="293.6" y="310.2" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-04-13: 8</title></text>
   <text x="293.6" y="324.4" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-04-14: 3</title></text>
   <text x="293.6" y="338.6" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-04-15: 3</title></text>
@@ -233,7 +233,7 @@
   <text x="426.4" y="367" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-06-12: 10</title></text>
   <text x="426.4" y="381.2" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-06-13: 0</title></text>
   <text x="443.0" y="296" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-06-14: 12</title></text>
-  <text x="443.0" y="310.2" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-06-15: 6</title></text>
+  <text x="443.0" y="310.2" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-06-15: 6</title></text>
   <text x="443.0" y="324.4" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-06-16: 9</title></text>
   <text x="443.0" y="338.6" fill="#0e4429" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">░░<title>2026-06-17: 1</title></text>
   <text x="443.0" y="352.8" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-06-18: 0</title></text>
@@ -248,7 +248,7 @@
   <text x="459.6" y="381.2" fill="#0e4429" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">░░<title>2026-06-27: 1</title></text>
   <text x="476.2" y="296" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-06-28: 9</title></text>
   <text x="476.2" y="310.2" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-06-29: 0</title></text>
-  <text x="476.2" y="324.4" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-06-30: 6</title></text>
+  <text x="476.2" y="324.4" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-06-30: 6</title></text>
   <text x="476.2" y="338.6" fill="#0e4429" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">░░<title>2026-07-01: 2</title></text>
   <text x="476.2" y="352.8" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-07-02: 10</title></text>
   <text x="476.2" y="367" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-07-03: 0</title></text>
@@ -257,7 +257,7 @@
   <text x="492.8" y="310.2" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-07-06: 3</title></text>
   <text x="492.8" y="324.4" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-07-07: 7</title></text>
   <text x="492.8" y="338.6" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-07-08: 0</title></text>
-  <text x="492.8" y="352.8" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-07-09: 6</title></text>
+  <text x="492.8" y="352.8" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-07-09: 6</title></text>
   <text x="492.8" y="367" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-07-10: 5</title></text>
   <text x="492.8" y="381.2" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-07-11: 0</title></text>
   <text x="509.4" y="296" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-07-12: 0</title></text>
@@ -303,7 +303,7 @@
   <text x="592.4" y="367" fill="#0e4429" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">░░<title>2026-08-21: 2</title></text>
   <text x="592.4" y="381.2" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-08-22: 14</title></text>
   <text x="609.0" y="296" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-08-23: 13</title></text>
-  <text x="609.0" y="310.2" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-08-24: 6</title></text>
+  <text x="609.0" y="310.2" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-08-24: 6</title></text>
   <text x="609.0" y="324.4" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-08-25: 0</title></text>
   <text x="609.0" y="338.6" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-08-26: 0</title></text>
   <text x="609.0" y="352.8" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-08-27: 9</title></text>
@@ -377,7 +377,7 @@
   <text x="775.0" y="324.4" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-11-03: 37</title></text>
   <text x="775.0" y="338.6" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-11-04: 24</title></text>
   <text x="775.0" y="352.8" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-11-05: 10</title></text>
-  <text x="775.0" y="367" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-11-06: 6</title></text>
+  <text x="775.0" y="367" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-11-06: 6</title></text>
   <text x="775.0" y="381.2" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-11-07: 49</title></text>
   <text x="791.6" y="296" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-11-08: 27</title></text>
   <text x="791.6" y="310.2" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-11-09: 19</title></text>
@@ -419,7 +419,8 @@
   <text x="874.6" y="324.4" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-12-15: 29</title></text>
   <text x="874.6" y="338.6" fill="#006d32" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▒▒<title>2026-12-16: 5</title></text>
   <text x="874.6" y="352.8" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-12-17: 58</title></text>
-  <text x="874.6" y="367" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-12-18: 25</title></text>
+  <text x="874.6" y="367" fill="#39d353" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">██<title>2026-12-18: 27</title></text>
   <text x="874.6" y="381.2" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-12-19: 0</title></text>
-  <text x="891.2" y="296" fill="#232a36" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">··<title>2026-12-20: 0</title></text>
+  <text x="891.2" y="296" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-12-20: 12</title></text>
+  <text x="891.2" y="310.2" fill="#26a641" font-size="9" textLength="14" lengthAdjust="spacingAndGlyphs">▓▓<title>2026-12-21: 11</title></text>
 </svg>
