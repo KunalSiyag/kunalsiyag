@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://kunalsiyag.github.io/projects/">all projects</a> /
+  <a href="https://github.com/dazzbuilds">dazzbuilds</a> /
   <a href="https://kunalsiyag.github.io/projects/?c=play">play my games</a> /
   <a href="https://kunalsiyag.github.io">site</a> /
   <a href="https://dev.to/kunalsiyag">dev.to</a> /
@@ -80,13 +81,15 @@ Self-destructing links for passwords, API keys and `.env` files. Encrypted in th
 
 **[Arcade](https://kunalsiyag.github.io/projects/?c=play)**: eight browser games and real-time scenes built end to end by MiniMax M4 (a rally stage, a pixel air racer, a platformer, living dioramas and more). Play them in your browser.
 
+**[dazzbuilds](https://github.com/dazzbuilds)**: my org for 3D demos, craft-in-code agent skills ([claycore](https://github.com/dazzbuilds/claycore), [sandcore](https://github.com/dazzbuilds/sandcore), [threadcore](https://github.com/dazzbuilds/threadcore)), browser playables, video pipelines, and [awesome-code-crafts](https://github.com/dazzbuilds/awesome-code-crafts).
+
 <details>
 <summary><b>more projects</b></summary>
 <br/>
 
 - **[Ask OLake](https://github.com/KunalSiyag/ask-olake)**: a docs assistant that cites every answer and admits when it doesn't know
 - **[altsvg](https://github.com/KunalSiyag/altsvg)**: turns alt text into a same-size SVG placeholder, plain or in ASCII
-- **[fieldcards](https://github.com/KunalSiyag/fieldcards)**: outdoor photos into printable scavenger-hunt cards, using a local Gemma model
+- **[fieldcards](https://github.com/dazzbuilds/fieldcards)**: outdoor photos into printable scavenger-hunt cards, using a local Gemma model
 - **[viralNest](https://github.com/KunalSiyag/viralNest)** · [live](https://pintdownload.app): find, save and reuse viral content
 - **[Project North Star](https://github.com/KunalSiyag/Project-NorthStar)**: a market-data platform with a Go matching engine; held sub-3 ms P99 engine latency at 5,000 ticks/sec in a live deployment
 - **[Project Atlas](https://github.com/KunalSiyag/Project-Atlas)**: a provider-independent AI agent platform in Go, starting from its inference gateway
